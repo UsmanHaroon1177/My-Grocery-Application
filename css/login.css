@@ -1,0 +1,347 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:  sans-serif;
+  color: #ffffff;
+
+}
+html,body{
+  display: grid;
+  background: #ffffffd3;
+}
+ 
+
+ 
+
+
+
+body {margin: 0;}
+
+ul.topnav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #003399;
+}
+
+ul.topnav li {float: left;}
+
+ul.topnav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover:not(.active) {
+background-color:#ffd500ea;
+color: #003399;
+}
+
+ul.topnav li a.active {background-color: #04AA6D;}
+
+ul.topnav li.right {float: right;}
+
+@media screen and (max-width: 600px) {
+  ul.topnav li.right{margin-right: 40%;
+	margin-left: auto;} 
+  ul.topnav li {float: none;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+.box{
+	
+	margin-left:auto;
+	margin-right:auto;
+
+	width: 380px;
+  background: #003399;
+  border-radius: 15px;
+   margin-bottom: 80px;
+  margin-top: 30px;
+  
+}
+.box .title{
+  font-size: 35px;
+  font-weight: 600;
+  text-align: center;
+line-height: 100px;
+  user-select: none;
+  border-radius: 14.9px 14.9px 0 0;
+  background:#ffd500ea;
+  color:#003399;
+
+}
+.box form{
+  padding: 1px 30px 50px 30px;
+}
+.box form .field{
+  height: 50px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  position: relative;
+}
+.box form .field input{
+  height: 100%;
+  width: 100%;
+  outline: none;
+  font-size: 17px;
+  padding-left: 20px;
+  border: 0px;
+  border-radius: 25px;
+  color:black;
+}
+
+ 
+form .content{
+  display: flex;
+  width: 100%;
+  height: 50px;
+  font-size: 16px;
+  align-items: center;
+  justify-content: space-around;
+}
+form .content .checkbox{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+ 
+ 
+
+form .field input[type="submit"]{
+  color:#003399;
+  background-color: #ffda1a;
+  padding-left: 0;
+  margin-top: -10px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+ 
+}
+
+
+
+form .field input[type="submit"]:hover{
+  transform: scale(0.9);
+}
+
+
+form .signup-link{
+  color: #ffffff;
+  margin-top: 20px;
+  text-align: center;
+}
+
+
+form .pass-link a,
+form .signup-link a{
+  color: #ffda1a;
+  text-decoration: none;
+}
+
+
+form .pass-link a:hover,
+form .signup-link a:hover{
+  text-decoration: underline;
+}
+
+
+
+form .checkbox{
+	margin-top: 20px;
+	text-align: center;
+
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+	background: #003399;
+	box-sizing: border-box;
+	width: 100%;
+	text-align: left;
+    color:#ffda1a;  
+    font-weight:400;
+	font:   18px sans-serif;
+	padding: 25px 20px;
+}
+
+.left,.center,.right{
+	display: inline-block;
+	vertical-align: top;
+}
+
+.left{
+	width: 40%;
+}
+
+ .links{
+    color:#fffa1a;  
+	margin: 20px 0 12px;
+	padding: 0;
+}
+
+ .links a{
+	display:inline-block;
+	line-height: 1.8;
+  font-weight:400;
+	text-decoration: none;
+	color:  inherit;
+}
+
+ .copyright{
+	font-weight: normal;
+	margin: 0;
+    color: #ffffff;
+
+}
+
+ul.topnav li.name {
+  font-size:x-large;}
+.center{
+	width: 35%;
+    color: white;
+}
+
+.center i{
+	color: #ffffff;
+	font-size: 25px;
+	width: 38px;
+	height: 38px;
+	text-align: center;
+	line-height: 42px;
+	margin: 10px 15px;
+	vertical-align: middle;
+}
+
+ 
+.center p{
+	display: inline-block;
+  font-weight:400;
+	vertical-align: middle;
+	margin:0;
+}
+
+.center p span{
+	display:block;
+	font-weight: normal;
+	font-size:14px;
+	line-height:2;
+}
+
+.center  a{
+    color: white;
+    text-decoration:underline; 
+ }
+ 
+
+ .right{
+	width: 20%;
+}
+
+.about{
+	line-height: 20px;
+    color:#ffda1a;  
+
+	font-size: 13px;
+	font-weight: normal;
+	margin: 0;
+}
+
+.about span{
+	display: block;
+	color:  #ffffff;
+	font-size: 20px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.icons{
+	margin-top: 25px;
+}
+
+.icons a{
+	display: inline-block;
+	width: 40px;
+	height: 35px;
+	cursor: pointer;
+
+	font-size: 28px;
+	color: #ffffff;
+	text-align: center;
+	line-height: 35px;
+	margin-right: 3px;
+	margin-bottom: 5px;
+}
+
+@media (max-width: 800px) {
+    
+	.footer{
+		font: bold 14px sans-serif;
+	}
+
+	.footer .left,
+	.footer .center,
+	.footer .right{
+		display: block;
+		width: 100%;
+		margin-bottom: 40px;
+		text-align: center;
+	}
+
+        
+
+	.footer .center i{
+		margin-left: 0;
+        
+	}
+
+}

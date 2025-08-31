@@ -1,0 +1,305 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:  sans-serif;
+  color: #ffffff;
+
+}
+html,body{
+  display: grid;
+  background: #ffffffd3;
+}
+ 
+ul.topnav li.name {
+    font-size:x-large;}
+ 
+
+.banner h1{
+  
+  background-color:#04AA6D;
+}
+
+body {margin: 0;}
+
+ul.topnav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #003399;
+}
+
+ul.topnav li {float: left;}
+
+ul.topnav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover:not(.active) {
+background-color:#ffd500ea;
+color: #003399;
+}
+
+ul.topnav li a.active {background-color: #04AA6D;}
+
+ul.topnav li.right {float: right;}
+
+@media screen and (max-width: 600px) {
+  ul.topnav li.right{margin-right: 40%;
+	margin-left: auto;} 
+  ul.topnav li {float: none;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.intro {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 520px;
+	background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.854) 100%), url("https://openai-labs-public-images-prod.azureedge.net/user-lhf2BRskDlkCMfLbw81k9KwW/generations/generation-vbAMWLHMfQGpBTdmhR6lbQeA/image.webp");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+  }
+  
+  .intro h1 {
+	font-family: sans-serif;
+	font-size: 60px;
+	color: #ffd500ea;
+	font-weight: bold;
+	text-transform: uppercase;
+	padding-bottom: 20px;
+  }
+  
+  .intro p {
+	font-size: 20px;
+	color: #d1d1d1;
+	text-transform: uppercase;
+	margin: 20px 0;
+  }
+  
+  .intro button {
+	background-color: #003399;
+	color: #fffa1a;
+	padding: 10px 25px;
+	border: none;
+	border-radius: 50px;
+  	cursor: pointer;
+   }
+
+
+  
+  .all_points {
+	margin-top: 4%;
+	
+ 	justify-content: space-around;
+	align-items: center;
+   }
+  
+  .all_points .points {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+   }
+  
+  .all_points .points i {
+ 	font-size: 50px;
+	color: #333333;
+    }
+  
+  .all_points .points .Heading {
+	font-size: 20px;
+	color: #333333;
+   }
+  
+  .all_points .points .text {
+	font-size: 15px;
+	color: #585858;
+   }
+  
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+footer {
+	background: #003399;
+	box-sizing: border-box;
+	width: 100%;
+	text-align: left;
+    color:#ffda1a;  
+    font-weight:400;
+	font:   18px sans-serif;
+	padding: 25px 20px;
+}
+
+.left,.center,.right{
+	display: inline-block;
+	vertical-align: top;
+}
+
+.left{
+	width: 40%;
+}
+
+ .links{
+    color:#fffa1a;  
+	margin: 20px 0 12px;
+	padding: 0;
+}
+
+ .links a{
+	display:inline-block;
+	line-height: 1.8;
+  font-weight:400;
+	text-decoration: none;
+	color:  inherit;
+}
+
+ .copyright{
+	font-weight: normal;
+	margin: 0;
+    color: #ffffff;
+
+}
+.center{
+	width: 35%;
+    color: white;
+}
+
+.center i{
+	color: #ffffff;
+	font-size: 25px;
+	width: 38px;
+	height: 38px;
+	text-align: center;
+	line-height: 42px;
+	margin: 10px 15px;
+	vertical-align: middle;
+}
+
+ 
+.center p{
+	display: inline-block;
+  font-weight:400;
+	vertical-align: middle;
+	margin:0;
+}
+
+.center p span{
+	display:block;
+	font-weight: normal;
+	font-size:14px;
+	line-height:2;
+}
+
+.center  a{
+    color: white;
+    text-decoration:underline; 
+ }
+ 
+
+ .right{
+	width: 20%;
+}
+
+.about{
+	line-height: 20px;
+    color:#ffda1a;  
+
+	font-size: 13px;
+	font-weight: normal;
+	margin: 0;
+}
+
+.about span{
+	display: block;
+	color:  #ffffff;
+	font-size: 20px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.icons{
+	margin-top: 25px;
+}
+
+.icons a{
+	display: inline-block;
+	width: 40px;
+	height: 35px;
+	cursor: pointer;
+
+	font-size: 28px;
+	color: #ffffff;
+	text-align: center;
+	line-height: 35px;
+	margin-right: 3px;
+	margin-bottom: 5px;
+}
+
+@media (max-width: 800px) {
+    
+	.footer{
+		font: bold 14px sans-serif;
+	}
+
+	.footer .left,
+	.footer .center,
+	.footer .right{
+		display: block;
+		width: 100%;
+		margin-bottom: 40px;
+		text-align: center;
+	}
+
+        
+
+	.footer .center i{
+		margin-left: 0;
+        
+	}
+
+}
